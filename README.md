@@ -28,9 +28,12 @@ quedan ocultos con la clase `.cv-off` para no dejar nunca un enlace roto.
 
 ## Imágenes
 
-`npm run optimize:images` regenera las versiones WebP (`public/invictus-burger.webp`
-y `public/certificado-juan-de-abreu.webp`) a partir de los originales en PNG.
-Los PNG originales se retiraron del repo (siguen en el historial de git).
+`npm run optimize:images` regenera las versiones WebP (`public/invictus-burger.webp`,
+`public/certificado-juan-de-abreu.webp` y
+`public/certificado-juan-de-abreu-datascience.webp`) a partir de los originales en PNG.
+Los PNG originales se retiraron del repo (siguen en el historial de git); el script
+omite los que no existan. Para añadir otra imagen, agrega un job en
+`tools/optimize-images.mjs` con `input`, `output`, `width` y `quality`.
 
 ## Despliegue
 

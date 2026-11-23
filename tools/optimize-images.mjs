@@ -7,6 +7,7 @@ import sharp from 'sharp';
 const jobs = [
     { input: 'public/invictus-burger.png', output: 'public/invictus-burger.webp', width: 640, quality: 80 },
     { input: 'public/CertificadoJuanDeAbreu.png', output: 'public/certificado-juan-de-abreu.webp', width: 720, quality: 80 },
+    { input: 'public/Certificado-Juan-De-Abreu-DataScience.png', output: 'public/certificado-juan-de-abreu-datascience.webp', width: 720, quality: 80 },
 ];
 
 const kb = (bytes) => `${(bytes / 1024).toFixed(0)} KB`;
@@ -14,7 +15,15 @@ const kb = (bytes) => `${(bytes / 1024).toFixed(0)} KB`;
 for (const job of jobs) {
     const input = path.resolve(job.input);
     const output = path.resolve(job.output);
-    const before = await stat(input);
+
+    let before;
+    try {
+        before = await stat(input);
+    } catch {
+        console.warn(`Aviso: no existe ${job.input}; se omite.`);
+        continue;
+    }
+
     const meta = await sharp(input).metadata();
     await sharp(input)
         .resize({ width: job.width, withoutEnlargement: true })

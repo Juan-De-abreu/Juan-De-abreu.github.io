@@ -42,6 +42,9 @@ window.translations = {
         'certificates.cert1.title': 'Curso de Iniciación al Desarrollo con IA',
         'certificates.cert1.description': 'Certificado de asistencia · 4 horas · El Nuevo Programador y BIG school',
         'certificates.cert1.date': '02/10/2026',
+        'certificates.cert2.title': 'Curso de Data Science con IA',
+        'certificates.cert2.description': 'Certificado de asistencia · 6 horas · BIG school y BIGSEO',
+        'certificates.cert2.date': '15/11/2026',
 
         // Proyectos
         'projects.title': 'Proyectos',
@@ -118,6 +121,9 @@ window.translations = {
         'certificates.cert1.title': 'Introduction to AI Development Course',
         'certificates.cert1.description': 'Certificate of attendance · 4 hours · El Nuevo Programador and BIG school',
         'certificates.cert1.date': '02/10/2026',
+        'certificates.cert2.title': 'Data Science with AI Course',
+        'certificates.cert2.description': 'Certificate of attendance · 6 hours · BIG school and BIGSEO',
+        'certificates.cert2.date': '15/11/2026',
 
         // Projects
         'projects.title': 'Projects',
